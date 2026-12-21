@@ -8,6 +8,7 @@ def main() -> None:
     os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
+    os.chmod(os.path.join(out, "entry.txt"), 0o644)
 
 if __name__ == "__main__":
     main()
